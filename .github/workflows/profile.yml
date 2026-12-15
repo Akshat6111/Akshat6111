@@ -19,19 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
-      - name: Install initial files once
-        if: hashFiles('profile-bundle.zip') != ''
-        run: |
-          echo 'd0e783adade7d98d0fa7a2bbdf2e19cca411855ef8e6f2455b6cb4e5f2092559  profile-bundle.zip' | sha256sum -c -
-          unzip -n profile-bundle.zip
-          git rm profile-bundle.zip
-          git add .gitignore assets fonts src README.md SETUP.md stats.json package*.json
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -m 'Install animated profile and daily stats generator'
-          git push
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
         with:
           node-version: '22'
       - name: Prepare renderer
