@@ -1,0 +1,59 @@
+name: Refresh profile
+on:
+  schedule:
+    - cron: '30 0 * * *' # 06:00 IST
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/profile.yml'
+      - 'src/**'
+      - 'package*.json'
+permissions:
+  contents: write
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'Akshat6111/Akshat6111' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install initial files once
+        if: hashFiles('profile-bundle.zip') != ''
+        run: |
+          echo 'd0e783adade7d98d0fa7a2bbdf2e19cca411855ef8e6f2455b6cb4e5f2092559  profile-bundle.zip' | sha256sum -c -
+          unzip -n profile-bundle.zip
+          git rm profile-bundle.zip
+          git add .gitignore assets fonts src README.md SETUP.md stats.json package*.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Install animated profile and daily stats generator'
+          git push
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare renderer
+        run: |
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm test
+      - name: Refresh counters and animations
+        env:
+          FORCE_RENDER: ${{ github.event_name != 'schedule' }}
+        run: |
+          result=0
+          node src/update.cjs || result=$?
+          if [[ $result != 0 && $result != 2 ]]; then exit "$result"; fi
+          git add README.md stats.json assets/github.{gif,png} assets/leetcode.{gif,png}
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh coding statistics'
+            git push
+          fi
+          exit "$result"
