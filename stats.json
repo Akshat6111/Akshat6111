@@ -1,0 +1,21 @@
+{
+  "github": {
+    "repos": 10,
+    "js": 5,
+    "py": 2,
+    "other": 3,
+    "contrib": 20,
+    "days": 10,
+    "through": "2026-12-15",
+    "checked": "2026-12-16"
+  },
+  "leetcode": {
+    "solved": 205,
+    "easy": 92,
+    "medium": 97,
+    "hard": 16,
+    "active": 174,
+    "streak": 57,
+    "checked": "2026-12-16"
+  }
+}
