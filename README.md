@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/liftoff.png">
-  <img src="./assets/liftoff.gif" width="100%" alt="Akshat · Full-stack developer. A rocket lifts off from a coastal launchpad at twilight.">
+  <img src="./assets/liftoff.gif" width="100%" alt="Akshat · Software Developer. A rocket lifts off from a coastal launchpad at twilight.">
 </picture>
 
 ### Hi, I’m Akshat
