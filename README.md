@@ -16,11 +16,11 @@ I like figuring out how things work behind the scenes. How does a chat app catch
 ### Coding stats
 
 <!-- stats:start -->
-<p><a href="https://leetcode.com/u/Akshat6111/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/leetcode.png"><img src="./assets/leetcode.gif" width="100%" alt="207 solved · 92 Easy · 99 Medium · 16 Hard · 175 active days · 57 day longest streak"></picture></a></p>
+<p><a href="https://leetcode.com/u/Akshat6111/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/leetcode.png"><img src="./assets/leetcode.gif" width="100%" alt="209 solved · 94 Easy · 99 Medium · 16 Hard · 176 active days · 57 day longest streak"></picture></a></p>
 
 <p><a href="https://github.com/Akshat6111?tab=repositories"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/github.png"><img src="./assets/github.gif" width="100%" alt="11 public repositories · 26 contributions on 12 days · 6 JavaScript · 2 Python · 3 other"></picture></a></p>
 
-<sub>LeetCode checked 2026-12-17 · GitHub checked 2026-12-17 · Contributions over 365 days ending 2026-12-17</sub>
+<sub>LeetCode checked 2026-12-18 · GitHub checked 2026-12-18 · Contributions over 365 days ending 2026-12-18</sub>
 <!-- stats:end -->
 
 [LeetCode profile](https://leetcode.com/u/Akshat6111/) · [GitHub repositories](https://github.com/Akshat6111?tab=repositories)
