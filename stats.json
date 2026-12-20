@@ -6,16 +6,16 @@
     "other": 3,
     "contrib": 26,
     "days": 12,
-    "through": "2026-12-19",
-    "checked": "2026-12-19"
+    "through": "2026-12-20",
+    "checked": "2026-12-20"
   },
   "leetcode": {
-    "solved": 211,
-    "easy": 96,
+    "solved": 213,
+    "easy": 98,
     "medium": 99,
     "hard": 16,
-    "active": 177,
+    "active": 178,
     "streak": 57,
-    "checked": "2026-12-19"
+    "checked": "2026-12-20"
   }
 }
