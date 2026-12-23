@@ -16,11 +16,11 @@ I like figuring out how things work behind the scenes. How does a chat app catch
 ### Coding stats
 
 <!-- stats:start -->
-<p><a href="https://leetcode.com/u/Akshat6111/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/leetcode.png"><img src="./assets/leetcode.gif" width="100%" alt="218 solved · 101 Easy · 101 Medium · 16 Hard · 180 active days · 57 day longest streak"></picture></a></p>
+<p><a href="https://leetcode.com/u/Akshat6111/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/leetcode.png"><img src="./assets/leetcode.gif" width="100%" alt="220 solved · 102 Easy · 102 Medium · 16 Hard · 181 active days · 57 day longest streak"></picture></a></p>
 
-<p><a href="https://github.com/Akshat6111?tab=repositories"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/github.png"><img src="./assets/github.gif" width="100%" alt="13 public repositories · 43 contributions on 15 days · 6 JavaScript · 3 Python · 4 other"></picture></a></p>
+<p><a href="https://github.com/Akshat6111?tab=repositories"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/github.png"><img src="./assets/github.gif" width="100%" alt="13 public repositories · 72 contributions on 16 days · 6 JavaScript · 3 Python · 4 other"></picture></a></p>
 
-<sub>LeetCode checked 2026-12-22 · GitHub checked 2026-12-22 · Contributions over 365 days ending 2026-12-22</sub>
+<sub>LeetCode checked 2026-12-23 · GitHub checked 2026-12-23 · Contributions over 365 days ending 2026-12-23</sub>
 <!-- stats:end -->
 
 [LeetCode profile](https://leetcode.com/u/Akshat6111/) · [GitHub repositories](https://github.com/Akshat6111?tab=repositories)
