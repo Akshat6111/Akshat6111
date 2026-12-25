@@ -4,18 +4,18 @@
     "js": 6,
     "py": 3,
     "other": 4,
-    "contrib": 98,
-    "days": 17,
-    "through": "2026-12-24",
-    "checked": "2026-12-24"
+    "contrib": 120,
+    "days": 18,
+    "through": "2026-12-25",
+    "checked": "2026-12-25"
   },
   "leetcode": {
-    "solved": 222,
+    "solved": 224,
     "easy": 102,
-    "medium": 104,
+    "medium": 106,
     "hard": 16,
-    "active": 182,
+    "active": 183,
     "streak": 57,
-    "checked": "2026-12-24"
+    "checked": "2026-12-25"
   }
 }
